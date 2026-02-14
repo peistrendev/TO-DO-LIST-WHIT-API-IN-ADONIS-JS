@@ -1,0 +1,3 @@
+Importante crear la DB y ejecutar las migraciones que tiene las API`s.
+
+Ya la vista Vue (taskToDo-app) tiene configurado por defecto la URL de la API de adonis en local
